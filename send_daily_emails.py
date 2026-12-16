@@ -438,7 +438,7 @@ def build_html_email(all_currency_data: dict[str, list[dict]], unsubscribe_url: 
     <p style="font-size:11px;color:#ccc;margin:16px 0 0;padding-top:16px;border-top:1px solid #f5f5f5;">
         <a href="{unsubscribe_href}" style="color:#bbb;text-decoration:none;">退订邮件</a>
         <span style="color:#ddd;margin:0 8px;">·</span>
-        <a href="https://lzc0403.github.io/BOC-Exchange-Rate/" style="color:#bbb;text-decoration:none;">访问网站</a>
+        <a href="https://boc-rate.pages.dev/" style="color:#bbb;text-decoration:none;">访问网站</a>
     </p>
 </td>
 </tr>

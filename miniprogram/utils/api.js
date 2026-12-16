@@ -1,5 +1,5 @@
 // utils/api.js
-const BASE_URL = 'https://lzc0403.github.io/BOC-Exchange-Rate/';
+const BASE_URL = 'https://boc-rate.pages.dev/';
 const CSV_FILES = {
   usd: 'boc_usd_cny.csv',
   hkd: 'boc_hkd_cny.csv'

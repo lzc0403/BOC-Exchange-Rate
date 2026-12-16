@@ -54,7 +54,7 @@ Page({
 
   onOpenSite() {
     wx.setClipboardData({
-      data: 'https://lzc0403.github.io/BOC-Exchange-Rate/',
+      data: 'https://boc-rate.pages.dev/',
       success: () => {
         wx.showToast({ title: '链接已复制，请在浏览器中打开', icon: 'none' });
       }

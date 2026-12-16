@@ -89,7 +89,7 @@ jobs:
         SUBSCRIBER_API_KEY: ${{ secrets.SUBSCRIBER_API_KEY }}
         # 退订链接签名密钥，须与 Cloudflare Worker `wrangler secret put UNSUBSCRIBE_SECRET` 配置同值；未配置时脚本回退使用 SUBSCRIBER_API_KEY
         UNSUBSCRIBE_SECRET: ${{ secrets.UNSUBSCRIBE_SECRET }}
-        UNSUBSCRIBE_BASE_URL: "https://lzc0403.github.io/BOC-Exchange-Rate/"
+        UNSUBSCRIBE_BASE_URL: "https://boc-rate.pages.dev/"
       run: |
         python send_daily_emails.py
 
@@ -121,21 +121,6 @@ jobs:
           boc_hkd_cny.csv
           boc.log
 
-    - name: Upload site as Pages artifact
-      uses: actions/upload-pages-artifact@v3
-      with:
-        path: site/
-
-  deploy-pages:
-    needs: scrape-exchange-rates
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-    - name: Deploy to GitHub Pages
-      id: deployment
-      uses: actions/deploy-pages@v4
+    # 网页部署已迁移到 Cloudflare Pages（连接本仓库自动部署，输出目录 site/）。
+    # 上面的 "Commit and push changes" 把 site/ 下的数据 push 到 master，
+    # 会自动触发 Cloudflare Pages 重新构建部署，无需 GitHub Pages 的 deploy job。

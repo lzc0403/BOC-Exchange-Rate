@@ -103,7 +103,7 @@ CSV file with columns:
 
 ## Live Demo
 
-- **Web Dashboard**: https://lzc0403.github.io/BOC-Exchange-Rate/
+- **Web Dashboard**: https://boc-rate.pages.dev/
 - **API Endpoint**: https://boc-subscription-api.lg111481.workers.dev
 
 ## Project Structure

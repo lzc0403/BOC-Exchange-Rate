@@ -82,7 +82,7 @@ CSV 文件包含以下列：
 
 ## 在线演示
 
-- **网页仪表盘**: https://lzc0403.github.io/BOC-Exchange-Rate/
+- **网页仪表盘**: https://boc-rate.pages.dev/
 - **API 端点**: https://boc-subscription-api.lg111481.workers.dev
 
 ## 项目结构

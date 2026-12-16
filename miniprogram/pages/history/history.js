@@ -91,7 +91,7 @@ Page({
 
   onDownload() {
     wx.setClipboardData({
-      data: 'https://lzc0403.github.io/BOC-Exchange-Rate/',
+      data: 'https://boc-rate.pages.dev/',
       success: () => wx.showToast({ title: '网站链接已复制到剪贴板', icon: 'none' })
     });
   }
